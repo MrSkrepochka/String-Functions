@@ -2,7 +2,7 @@
 #include "functions.h"
 
 
-
+//
 int main()
 {
     const char str0 [] = "Я поглажу Полторашку\n";

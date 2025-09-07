@@ -14,3 +14,4 @@ char* strdup (const char* str);
 ssize_t getline (char **str, size_t *strSize, FILE *fileToRead);
 
 #endif
+//

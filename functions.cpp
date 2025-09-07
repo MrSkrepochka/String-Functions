@@ -113,7 +113,7 @@ char* fgets (char *str, int maxReadNumber, FILE *fileToRead)
     }
     return strCopy;
 }*/
-
+//
 ssize_t getline (char **str, size_t *strSize, FILE *fileToRead)
 {
     int i = 0;
